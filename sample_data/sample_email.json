@@ -1,0 +1,80 @@
+{
+  "emails": [
+    {
+      "id": "msg-001",
+      "from": "sarah.chen@adptotalsource.com",
+      "to": "quotes@horizonpeo.com",
+      "subject": "RE: PEO Quote Request - Meridian Tech Solutions (47 EEs)",
+      "date": "2026-03-18T14:23:00Z",
+      "body": "Hi Team,\n\nPlease find attached the updated PEO quote for Meridian Tech Solutions. This includes the revised medical plan rates from UnitedHealthcare and the updated workers' comp class code breakdown you requested.\n\nKey highlights:\n- Medical: UHC Select PPO with 75% employer contribution\n- Admin fee: $210/employee/month\n- Workers comp: Experience mod at 0.92\n- 401(k) admin included at $18/ee/mo\n\nLet me know if you need any adjustments to the tier structure.\n\nBest regards,\nSarah Chen\nAccount Executive, ADP TotalSource\n(512) 555-0184",
+      "attachments": [
+        {
+          "filename": "ADP_TotalSource_Quote_MeridianTech_2026Q2.pdf",
+          "size_kb": 342,
+          "mime_type": "application/pdf",
+          "status": "parsed"
+        }
+      ],
+      "parsed": true,
+      "provider_detected": "ADP TotalSource",
+      "quote_id_extracted": "ADP-2026-4471"
+    },
+    {
+      "id": "msg-002",
+      "from": "michael.ross@paychex.com",
+      "to": "quotes@horizonpeo.com",
+      "subject": "Paychex PEO Proposal - Meridian Tech Solutions",
+      "date": "2026-03-20T09:45:00Z",
+      "body": "Good morning,\n\nAttached is the Paychex PEO proposal for Meridian Tech Solutions, 47 employees based in Texas.\n\nWe've included our HSA-compatible medical option through Aetna which provides significant savings on the premium side. Our admin fee is competitive at $185/ee/month and includes full HR support.\n\nPlease review and let me know if the client would like to schedule a benefits overview call.\n\nRegards,\nMichael Ross\nSr. Sales Consultant, Paychex PEO\n(512) 555-0291",
+      "attachments": [
+        {
+          "filename": "Paychex_PEO_Proposal_MeridianTech_47EE.pdf",
+          "size_kb": 518,
+          "mime_type": "application/pdf",
+          "status": "parsed"
+        }
+      ],
+      "parsed": true,
+      "provider_detected": "Paychex PEO",
+      "quote_id_extracted": "PCX-2026-8832"
+    },
+    {
+      "id": "msg-003",
+      "from": "jennifer.watts@insperity.com",
+      "to": "quotes@horizonpeo.com",
+      "subject": "Insperity Quote - Meridian Tech Solutions (47 employees)",
+      "date": "2026-03-19T16:12:00Z",
+      "body": "Hi there,\n\nThank you for the opportunity to quote Meridian Tech Solutions. Attached is our comprehensive PEO proposal.\n\nOur Insperity Premier PPO through BCBS provides broad network access which is important for your client's distributed team. We've also included our full-service EAP and enhanced 401(k) administration.\n\nHappy to walk through the numbers whenever it's convenient.\n\nBest,\nJennifer Watts\nRegional Sales Director, Insperity\n(512) 555-0437",
+      "attachments": [
+        {
+          "filename": "Insperity_Premier_Quote_MeridianTech_2026.pdf",
+          "size_kb": 485,
+          "mime_type": "application/pdf",
+          "status": "pending"
+        }
+      ],
+      "parsed": false,
+      "provider_detected": null,
+      "quote_id_extracted": null
+    },
+    {
+      "id": "msg-004",
+      "from": "david.kumar@trinet.com",
+      "to": "quotes@horizonpeo.com",
+      "subject": "TriNet Proposal Ready - Meridian Tech",
+      "date": "2026-03-22T11:30:00Z",
+      "body": "Team,\n\nOur proposal for Meridian Tech is ready. Attached for your review.\n\nWe're offering our Zenith PPO plan with Cigna. Note that we can also bundle payroll processing at no additional admin cost for the first 6 months as a new client incentive.\n\nLooking forward to your feedback.\n\nDavid Kumar\nEnterprise Sales, TriNet\n(512) 555-0563",
+      "attachments": [
+        {
+          "filename": "TriNet_Zenith_Proposal_MeridianTech.pdf",
+          "size_kb": 396,
+          "mime_type": "application/pdf",
+          "status": "pending"
+        }
+      ],
+      "parsed": false,
+      "provider_detected": null,
+      "quote_id_extracted": null
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "quotes": [
+    {
+      "provider": "ADP TotalSource",
+      "quote_id": "ADP-2026-4471",
+      "quote_date": "2026-03-18",
+      "effective_date": "2026-04-01",
+      "employee_count": 47,
+      "medical_plans": {
+        "plan_name": "ADP Select PPO",
+        "carrier": "UnitedHealthcare",
+        "tiers": {
+          "employee_only": 485.00,
+          "employee_spouse": 1020.00,
+          "employee_children": 890.00,
+          "family": 1410.00
+        },
+        "employer_contribution_pct": 75,
+        "tier_distribution": {
+          "employee_only": 22,
+          "employee_spouse": 10,
+          "employee_children": 8,
+          "family": 7
+        }
+      },
+      "dental": {
+        "plan_name": "ADP Dental PPO",
+        "carrier": "MetLife",
+        "per_employee_monthly": 42.50,
+        "employer_contribution_pct": 100
+      },
+      "vision": {
+        "plan_name": "ADP Vision",
+        "carrier": "VSP",
+        "per_employee_monthly": 11.80,
+        "employer_contribution_pct": 100
+      },
+      "admin_fee_per_employee_monthly": 210.00,
+      "workers_comp": {
+        "class_codes": [
+          {"code": "8810", "description": "Clerical Office", "rate_per_100": 0.32, "payroll_estimate": 1850000},
+          {"code": "8742", "description": "Sales Outside", "rate_per_100": 0.58, "payroll_estimate": 920000},
+          {"code": "5191", "description": "Office Machine Install", "rate_per_100": 2.15, "payroll_estimate": 340000}
+        ],
+        "experience_mod": 0.92
+      },
+      "taxes": {
+        "suta_rate_pct": 2.70,
+        "futa_rate_pct": 0.60,
+        "fica_employer_pct": 7.65,
+        "state": "Texas"
+      },
+      "additional_services": {
+        "401k_admin_per_employee_monthly": 18.00,
+        "eap_per_employee_monthly": 2.50,
+        "cobra_admin_monthly": 125.00,
+        "hr_helpdesk_monthly": 0.00
+      }
+    },
+    {
+      "provider": "Paychex PEO",
+      "quote_id": "PCX-2026-8832",
+      "quote_date": "2026-03-20",
+      "effective_date": "2026-04-01",
+      "employee_count": 47,
+      "medical_plans": {
+        "plan_name": "Paychex Select HSA-Compatible",
+        "carrier": "Aetna",
+        "tiers": {
+          "employee_only": 465.00,
+          "employee_spouse": 985.00,
+          "employee_children": 855.00,
+          "family": 1350.00
+        },
+        "employer_contribution_pct": 75,
+        "tier_distribution": {
+          "employee_only": 22,
+          "employee_spouse": 10,
+          "employee_children": 8,
+          "family": 7
+        }
+      },
+      "dental": {
+        "plan_name": "Paychex Dental DHMO",
+        "carrier": "Guardian",
+        "per_employee_monthly": 38.00,
+        "employer_contribution_pct": 100
+      },
+      "vision": {
+        "plan_name": "Paychex Vision",
+        "carrier": "EyeMed",
+        "per_employee_monthly": 9.50,
+        "employer_contribution_pct": 100
+      },
+      "admin_fee_per_employee_monthly": 185.00,
+      "workers_comp": {
+        "class_codes": [
+          {"code": "8810", "description": "Clerical Office", "rate_per_100": 0.29, "payroll_estimate": 1850000},
+          {"code": "8742", "description": "Sales Outside", "rate_per_100": 0.52, "payroll_estimate": 920000},
+          {"code": "5191", "description": "Office Machine Install", "rate_per_100": 1.95, "payroll_estimate": 340000}
+        ],
+        "experience_mod": 0.92
+      },
+      "taxes": {
+        "suta_rate_pct": 2.70,
+        "futa_rate_pct": 0.60,
+        "fica_employer_pct": 7.65,
+        "state": "Texas"
+      },
+      "additional_services": {
+        "401k_admin_per_employee_monthly": 15.00,
+        "eap_per_employee_monthly": 0.00,
+        "cobra_admin_monthly": 100.00,
+        "hr_helpdesk_monthly": 0.00
+      }
+    },
+    {
+      "provider": "Insperity",
+      "quote_id": "INS-2026-5590",
+      "quote_date": "2026-03-19",
+      "effective_date": "2026-04-01",
+      "employee_count": 47,
+      "medical_plans": {
+        "plan_name": "Insperity Premier PPO",
+        "carrier": "Blue Cross Blue Shield",
+        "tiers": {
+          "employee_only": 520.00,
+          "employee_spouse": 1095.00,
+          "employee_children": 950.00,
+          "family": 1510.00
+        },
+        "employer_contribution_pct": 75,
+        "tier_distribution": {
+          "employee_only": 22,
+          "employee_spouse": 10,
+          "employee_children": 8,
+          "family": 7
+        }
+      },
+      "dental": {
+        "plan_name": "Insperity Dental PPO",
+        "carrier": "Delta Dental",
+        "per_employee_monthly": 48.00,
+        "employer_contribution_pct": 100
+      },
+      "vision": {
+        "plan_name": "Insperity Vision",
+        "carrier": "VSP",
+        "per_employee_monthly": 13.20,
+        "employer_contribution_pct": 100
+      },
+      "admin_fee_per_employee_monthly": 245.00,
+      "workers_comp": {
+        "class_codes": [
+          {"code": "8810", "description": "Clerical Office", "rate_per_100": 0.35, "payroll_estimate": 1850000},
+          {"code": "8742", "description": "Sales Outside", "rate_per_100": 0.61, "payroll_estimate": 920000},
+          {"code": "5191", "description": "Office Machine Install", "rate_per_100": 2.28, "payroll_estimate": 340000}
+        ],
+        "experience_mod": 0.92
+      },
+      "taxes": {
+        "suta_rate_pct": 2.70,
+        "futa_rate_pct": 0.60,
+        "fica_employer_pct": 7.65,
+        "state": "Texas"
+      },
+      "additional_services": {
+        "401k_admin_per_employee_monthly": 22.00,
+        "eap_per_employee_monthly": 3.75,
+        "cobra_admin_monthly": 150.00,
+        "hr_helpdesk_monthly": 0.00
+      }
+    }
+  ]
+}
